@@ -1,0 +1,3 @@
+1. **C4 Model**: ofrece un mapa visual jerárquico de la arquitectura —contexto, sistemas, contenedores y componentes— que permite entender rápidamente qué existe, cómo se relaciona y dónde profundizar. (Página oficial)
+2. **ADRs**: convierten decisiones aisladas en un historial uniforme y rastreable, mostrando explícitamente el contexto, la decisión tomada, las alternativas y sus consecuencias. (Repositorio en GitHub)
+3. **OpenAPI**: presenta la API como un contrato estructurado y navegable de endpoints, parámetros, autenticación, solicitudes y respuestas, utilizable además por herramientas para generar documentación, clientes o validaciones. (GitHub REST API · Stripe API)
